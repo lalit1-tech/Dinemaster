@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search, MapPin, Calendar, Users } from "lucide-react";
-import { assets } from "../../assets/assets";
 
 export default function Hero() {
     const navigate = useNavigate();
